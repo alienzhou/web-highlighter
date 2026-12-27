@@ -1,4 +1,4 @@
-import { expect } from 'chai';
+import { describe, it, expect, beforeEach, afterEach } from 'vitest';
 import { readFileSync } from 'fs';
 import { resolve } from 'path';
 import jsdomGlobal from 'jsdom-global';
@@ -31,8 +31,7 @@ const rangeOf = ($text: Node, start: number, end: number) => {
     return range;
 };
 
-describe('Highlighter behaviour', function () {
-    this.timeout(50000);
+describe('Highlighter behaviour', () => {
 
     let cleanup: () => void;
     let highlighter: Highlighter;

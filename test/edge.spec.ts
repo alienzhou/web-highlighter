@@ -1,4 +1,4 @@
-import { expect } from 'chai';
+import { describe, it, expect, beforeEach, afterEach } from 'vitest';
 import jsdomGlobal from 'jsdom-global';
 import sinon from 'sinon';
 import Highlighter from '../src/index';
@@ -9,8 +9,7 @@ import { restoreSelection } from '../src/model/range/selection';
 import { eventEmitter, INTERNAL_ERROR_EVENT, UNKNOWN_IDX, DATASET_IDENTIFIER } from '../src/util/const';
 import { ERROR } from '../src/types';
 
-describe('Edge cases', function () {
-    this.timeout(50000);
+describe('Edge cases', () => {
 
     let cleanup: () => void;
     let highlighter: Highlighter;
