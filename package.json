@@ -9,7 +9,7 @@
     "dist"
   ],
   "engines": {
-    "node": "22.22.1"
+    "node": "^22.15.1"
   },
   "packageManager": "npm@10.9.9",
   "browserslist": [
