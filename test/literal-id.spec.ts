@@ -1,9 +1,8 @@
-import { expect } from 'chai';
+import { describe, it, expect, beforeEach, afterEach } from 'vitest';
 import jsdomGlobal from 'jsdom-global';
 import Highlighter from '../src/index';
 
-describe('Literal highlight IDs', function () {
-    this.timeout(50000);
+describe('Literal highlight IDs', () => {
 
     let cleanup: () => void;
     let highlighter: Highlighter;
