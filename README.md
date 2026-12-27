@@ -41,7 +41,7 @@ web-highlighter helps you implement text highlighting and persistence on website
 
 ## Development
 
-This project uses Node.js `22.15.1` and publishes ES5 output with IE11 support. With [nvm](https://github.com/nvm-sh/nvm) installed, run:
+This project pins Node.js `22.22.1` for development (`.nvmrc`). The published package supports Node.js `^22.15.1` and retains ES5 output with IE11 support. With [nvm](https://github.com/nvm-sh/nvm) installed, run:
 
 ```bash
 nvm use
